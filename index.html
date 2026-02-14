@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>لسوو ❤️</title>
+  <style>
+    body {
+      margin:0;
+      font-family: "Arial", sans-serif;
+      text-align:center;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      color:white;
+      direction: rtl;
+    }
+    .box { margin-top:20%; }
+    input {
+      padding:10px; border-radius:10px; border:none; text-align:center;
+    }
+    button {
+      padding:10px 20px; border:none; border-radius:10px;
+      background:white; color:#ff4d6d; font-weight:bold; cursor:pointer;
+    }
+    img {
+      width:260px; border-radius:20px; margin-top:20px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+
+<div id="lock" class="box">
+  <h1>🔒 أدخلي كلمة السر يا سوو 💕</h1>
+  <input type="password" id="pass" placeholder="كلمة السر">
+  <br><br>
+  <button onclick="unlock()">افتحي 💌</button>
+</div>
+
+<div id="content" style="display:none;" class="box">
+  <h1>💌 لسوو الغالية</h1>
+  <p>
+    إذا كنتِ تقرئين هذا…  
+    فأنا لا زلت أختاركِ دائماً ❤️
+  </p>
+  <img src="https://picsum.photos/300">
+  <p>
+    صنعت هذا الموقع فقط من أجلكِ 💖
+  </p>
+</div>
+
+<script>
+function unlock() {
+  var password = document.getElementById("pass").value;
+  if(password === "soo"){
+    document.getElementById("lock").style.display = "none";
+    document.getElementById("content").style.display = "block";
+  } else {
+    alert("كلمة السر خطأ 😢");
+  }
+}
+</script>
+
+</body>
+</html>
